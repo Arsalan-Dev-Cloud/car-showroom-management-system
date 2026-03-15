@@ -2,7 +2,6 @@ Create the Data Base name "showroom" in the phpmyadmin panel and run qery step b
 
 
 
-------------------------------------------------------------------------------------------------------------------------
 1.For Login Form, Forgot password Form and for Signup Form use this single query:-
 CREATE TABLE users (
     id INT AUTO_INCREMENT PRIMARY KEY,
@@ -11,7 +10,7 @@ CREATE TABLE users (
     phone_number VARCHAR(15) NOT NULL,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
--------------------------------------------------------------------------------------------------------------------------
+
 
 
 
@@ -27,7 +26,7 @@ CREATE TABLE car_registration (
     remarks TEXT,
     registration_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
--------------------------------------------------------------------------------------------------------------------------
+
 
 
 3.For Contact Form use this MySql query:-
@@ -38,7 +37,7 @@ CREATE TABLE contact_messages (
     message TEXT NOT NULL,
     message_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
---------------------------------------------------------------------------------------------------------------------------
+
 
 
 
@@ -54,9 +53,7 @@ CREATE TABLE test_drive (
     address TEXT,
     booking_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
---------------------------------------------------------------------------------------------------------------------------
 
 
 
 After all things done:- Open first page of Website by this link "http://localhost/Showroom%20Project/Main_Pages/login.html".
---------------------------------------------------------------------------------------------------------------------------
